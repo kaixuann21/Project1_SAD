@@ -2,13 +2,13 @@ TheAnalyst_Project1_SAD_20252026
 # FlexServe – AI-Based Service Marketplace Platform
 
 ## 📌 About the Project
-FlexServe is a service marketplace platform that helps users find and book different types of services in one place. Instead of using multiple apps, users can access services like tutoring, personal services, creative work, and home services through a single platform.
+FlexServe is a service marketplace platform that helps users find and book different types of services in one platform. Users can access services like tutoring, personal services, creative work, and home services through a platform.
 
 ## 🎯 What We Aim to Do
 - Bring multiple services into one platform  
 - Allow flexible booking (hourly, daily, or session-based)  
 - Help users find suitable service providers more easily  
-- Improve overall user experience  
+- Improve user experience  
 
 ## ⚙️ Main Features
 - Multi-service booking platform  
@@ -29,9 +29,6 @@ FlexServe is a service marketplace platform that helps users find and book diffe
 - Member 2: CHIA JIE LING
 - Member 3: CHRISTINE LOO QI HUAN 
 - Member 4: SITI NUR AISHAH BINTI MOHD ROSLAN 
-
-## 📊 Project Management
-We use GitHub to manage our project, track progress, and collaborate as a team. A Kanban board is used to organize tasks and monitor workflow.
 
 ## 📌 Status
 Project in progress 🚀
