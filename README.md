@@ -31,5 +31,5 @@ FlexServe is a service marketplace platform that helps users find and book diffe
 - Member 4: SITI NUR AISHAH BINTI MOHD ROSLAN 
 
 ## 📌 Status
-Project in progress 🚀
+Project completed 🚀
 
