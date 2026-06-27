@@ -1,5 +1,7 @@
 TheAnalyst_Project1_SAD_20252026
 # FlexServe – AI-Based Service Marketplace Platform
+# Figma Prototype Link:
+https://www.figma.com/design/whk0we8SQ5PyCvhGVk497G/SAD-FlexServe?node-id=0-1&t=WEWVwXeHV3ePnak2-1
 
 ## 📌 About the Project
 FlexServe is a service marketplace platform that helps users find and book different types of services in one platform. Users can access services like tutoring, personal services, creative work, and home services through a platform.
